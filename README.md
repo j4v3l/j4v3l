@@ -1,6 +1,21 @@
 <h1 align="center">Hi 👋, I'm Javel</h1>
 <h3 align="center">A passionate server-side developer from Jamaica</h3>
 
+<h2 align="center"><a href="https://github.com/j4v3l/ADS-B_TUI">ADS-B TUI</a></h2>
+
+<p align="center">
+  I built a flight tracker in Rust that turns your terminal into a live radar display.<br>
+  Connect an ADS-B feed, press <kbd>R</kbd> for radar, then use the arrow keys to select an aircraft.
+</p>
+
+<p align="center">
+  <a href="https://github.com/j4v3l/ADS-B_TUI"><img src="https://raw.githubusercontent.com/j4v3l/ADS-B_TUI/main/assets/screenshots/radar-view.png" width="680" alt="ADS-B TUI radar showing aircraft headings, range rings and the selected flight’s altitude and speed"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/j4v3l/ADS-B_TUI/releases/latest"><strong>Download for Windows, macOS or Linux</strong></a> · <a href="https://github.com/j4v3l/ADS-B_TUI#-quick-start">Setup guide</a>
+</p>
+
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=j4v3l&label=Profile%20views&color=0e75b6&style=flat" alt="j4v3l" /> </p>
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=j4v3l" alt="j4v3l" /></a> </p>
