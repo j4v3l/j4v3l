@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/j4v3l/ADS-B_TUI/releases/latest"><strong>Download for Windows, macOS or Linux</strong></a> · <a href="https://github.com/j4v3l/ADS-B_TUI#readme">Setup guide</a>
+  <a href="https://github.com/j4v3l/ADS-B_TUI/releases/latest"><strong>Download for Windows, macOS or Linux</strong></a> · <a href="https://github.com/j4v3l/ADS-B_TUI#-quick-start">Setup guide</a>
 </p>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=j4v3l&label=Profile%20views&color=0e75b6&style=flat" alt="j4v3l" /> </p>
